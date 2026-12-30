@@ -1,0 +1,1 @@
+{"hp":{"lr":0.0001,"weight_decay":1e-05,"batch_size":256,"max_epochs":60,"patience":10},"aug":true,"seeds":[0,1,2],"dbs":["mitdb","svdb"],"sensitivity":true,"batches":[1,16,64,256,1024],"bench_duration":20,"selected_by":"mean validation macro-F1 over MITDB+SVDB, seeds 0-1, see tuning/tuning_results.csv"}
